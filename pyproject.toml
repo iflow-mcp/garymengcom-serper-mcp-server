@@ -1,5 +1,5 @@
 [project]
-name = "serper-mcp-server"
+name = "iflow-mcp_garymengcom-serper-mcp-server"
 dynamic = ["version"]
 description = "A MCP server for Serper"
 keywords = ["serper", "mcp", "server", "google", "search"]
@@ -30,4 +30,4 @@ version_scheme = "post-release"
 local_scheme = "no-local-version"
 
 [project.scripts]
-serper-mcp-server = "serper_mcp_server:main"
+iflow-mcp_garymengcom-serper-mcp-server = "serper_mcp_server:main"
